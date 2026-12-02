@@ -1,0 +1,112 @@
+/* Elegant Chic and Sophisticated Boutique - shared stylesheet
+   Palette (4 colors): ivory #F8F5EF, champagne gold #C6A15B, soft beige #E8DDCC, charcoal #2F2A26
+   Fonts (2 families): Playfair Display (headings), Arial (body, navigation, forms)
+   Approach: mobile-first. Base rules are for phones; min-width media queries enlarge the layout. */
+
+:root {
+  --ivory: #F8F5EF;
+  --gold: #C6A15B;
+  --beige: #E8DDCC;
+  --charcoal: #2F2A26;
+  --heading-font: "Playfair Display", Georgia, serif;
+  --body-font: Arial, Helvetica, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--body-font);
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--charcoal);
+  background: var(--ivory);
+}
+
+h1, h2, h3, .brand { font-family: var(--heading-font); line-height: 1.2; color: var(--charcoal); }
+h1 { font-size: 1.9rem; margin: 0 0 1rem; }
+h2 { font-size: 1.5rem; margin: 2rem 0 1rem; padding-bottom: .4rem; border-bottom: 2px solid var(--gold); }
+h3 { font-size: 1.2rem; margin: 0 0 .5rem; }
+p { margin: 0 0 1rem; }
+
+a { color: var(--charcoal); text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a:visited { color: var(--charcoal); }
+a:hover { text-decoration-color: var(--charcoal); }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 3px solid var(--charcoal);
+  outline-offset: 3px;
+}
+
+.skip-link { position: absolute; left: -999px; top: 0; padding: .6rem 1rem; background: var(--charcoal); color: var(--ivory); z-index: 10; }
+.skip-link:focus { left: 0; }
+.skip-link:visited { color: var(--ivory); }
+
+/* Header and navigation (Flexbox) */
+header { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 1.25rem 1rem .5rem; background: var(--beige); border-bottom: 3px solid var(--gold); }
+.brand { margin: 0; font-size: 1.45rem; font-weight: 700; letter-spacing: .04em; }
+.brand a { text-decoration: none; }
+.tagline { margin: .25rem 0 .5rem; font-style: italic; }
+nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .25rem .5rem; }
+nav a { padding: .6rem .8rem; font-weight: bold; font-size: .95rem; text-decoration: none; border-bottom: 3px solid transparent; }
+nav a:hover { border-bottom-color: var(--charcoal); }
+nav a[aria-current="page"] { border-bottom-color: var(--gold); }
+
+main { width: 92%; max-width: 1100px; margin: 1.5rem auto 2.5rem; }
+.intro { max-width: 46rem; margin: 0 auto 2rem; text-align: center; }
+
+/* Buttons */
+.button, button {
+  display: inline-block; padding: .85rem 1.4rem; border: 2px solid var(--charcoal);
+  background: var(--gold); color: var(--charcoal);
+  font: bold .95rem var(--body-font); text-decoration: none; cursor: pointer;
+}
+.button:visited { color: var(--charcoal); }
+.button:hover, button:hover { background: var(--charcoal); color: var(--ivory); }
+
+/* Images, figure, video */
+img { display: block; max-width: 100%; height: auto; }
+.hero-image { width: 100%; max-height: 320px; object-fit: cover; border: 3px solid var(--gold); }
+figure { margin: 1.5rem 0; }
+figure img { width: 100%; border: 3px solid var(--gold); }
+figcaption { padding-top: .5rem; font-size: .9rem; font-style: italic; }
+video { display: block; width: 100%; height: auto; background: var(--charcoal); }
+
+/* Card layout (Flexbox, one column on phones) */
+.cards { display: flex; flex-wrap: wrap; gap: 1.25rem; }
+.card { flex: 1 1 100%; padding: 1rem; background: var(--beige); border-top: 4px solid var(--gold); }
+.card img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; margin-bottom: .75rem; }
+.card h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1.3rem; }
+.card p:last-child { margin-bottom: 0; }
+
+/* Contact form */
+form { max-width: 44rem; padding: 1.25rem; background: var(--beige); border: 2px solid var(--charcoal); }
+fieldset { margin: 0 0 1.25rem; padding: .75rem 1rem 1rem; border: 2px solid var(--gold); }
+legend { padding: 0 .4rem; font-weight: bold; }
+label { display: block; margin: .9rem 0 .3rem; font-weight: bold; }
+input, select, textarea { width: 100%; padding: .75rem; border: 2px solid var(--charcoal); background: var(--ivory); color: var(--charcoal); font: 1rem var(--body-font); }
+textarea { resize: vertical; }
+input:user-invalid, select:user-invalid, textarea:user-invalid { border-width: 4px; }
+.hint, .notice { font-size: .9rem; }
+.hint { margin: .3rem 0 0; }
+
+footer { padding: 1.5rem 1rem; text-align: center; font-size: .9rem; background: var(--charcoal); color: var(--ivory); border-top: 4px solid var(--gold); }
+footer p { margin: .25rem 0; }
+
+/* Tablet and up */
+@media (min-width: 600px) {
+  .card { flex-basis: calc(50% - .625rem); }
+  .brand { font-size: 1.9rem; }
+  .hero-image { max-height: 420px; }
+}
+
+/* Desktop */
+@media (min-width: 960px) {
+  header { padding-top: 1.75rem; }
+  .brand { font-size: 2.3rem; }
+  h1 { font-size: 2.6rem; }
+  h2 { font-size: 1.75rem; }
+  main { margin-top: 2.5rem; }
+  .hero-image { max-height: 510px; }
+  .cards-3 .card { flex-basis: calc(33.333% - .9rem); }
+  .cards-4 .card { flex-basis: calc(25% - 1rem); }
+}
