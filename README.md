@@ -1,10 +1,8 @@
-# Elegant Chic and Sophisticated Boutique
-
-A four-page responsive website for a women's fashion boutique that sells clothing, handbags, shoes, and accessories. It is a student project for **Introduction to Web Development**.
+# Elegant_ChiC_Sophisticated_Boutique
 
 **Author:** Christmene Cesaire
 
-**Live site:** https://YOUR-USERNAME.github.io/elegant-chic-boutique/
+**Live site:** https://maychristee-prog.github.io/elegant-chic-Sophisticated_boutique/
 
 ## Pages
 
@@ -13,7 +11,7 @@ A four-page responsive website for a women's fashion boutique that sells clothin
 | `index.html` | Home page with a welcome message, a responsive hero image, three feature cards, and a video section |
 | `products.html` | Shop Collection page with four category cards: Clothing, Handbags, Shoes, and Accessories |
 | `about.html` | Our Story page with the boutique's mission, values, and a figure with a caption |
-| `contact.html` | Contact page with a validated form |
+| `contact.html` | 720-312-42-52 |
 | `styles.css` | One shared stylesheet linked from all four pages |
 | `script.js` | JavaScript for the Favorites feature and the contact form validation and saved draft |
 
@@ -27,7 +25,7 @@ Gold is used for borders, underlines, and the button background. All text is cha
 
 **Layout:** The site is mobile-first. The base styles are written for phones, and two `min-width` media queries (600px and 960px) add columns and larger text. Flexbox controls the header, the navigation, and the card rows.
 
-## JavaScript features (Touchstone 4)
+## JavaScript features
 
 - **Favorites (Shop Collection page):** Each category card gets a **Favorite** button. Clicking it saves or removes the category and updates the **My Favorites** list and count right away. Favorites are saved in `localStorage` and restored when the page is reloaded or revisited.
 - **Contact form validation:** JavaScript checks the name, email, optional phone number, topic, and message. Invalid submissions are stopped, an error message appears directly under each field with a problem, focus moves to the first error, and nothing the user typed is lost. Errors clear as soon as the entry is fixed.
@@ -46,11 +44,11 @@ Gold is used for borders, underlines, and the button background. All text is cha
 
 ## How to run
 
-No build step is needed. Download or clone the repository and open `index.html` in a web browser. Keep all of the files in the same folder.
+Download or clone the repository and open `index.html` in a web browser. Keep all of the files in the same folder.
 
 ## Notes and known limitations
 
 - **Video:** The home page expects `media/boutique-fashion-show.mp4` and `media/boutique-fashion-show.vtt`. These files are not included. Until they are added, the video area shows the poster image or the fallback text.
-- **Contact form:** The form demonstrates HTML structure, JavaScript validation, and saved drafts only. A live site would need a server-side handler to receive submissions.
-- **Email address:** `hello@elegantchicboutique.example` is a sample address.
+- **Contact form:** 720-312-4252 HTML structure, JavaScript validation, and saved drafts only. A live site would need a server-side handler to receive submissions.
+- **Email address:** `timeless clothing@elegantchicboutique.example` is a sample address.
 - **Images:** The photographs are hosted on Unsplash and are for illustration. Replace them with boutique-owned or properly licensed images before real use.
